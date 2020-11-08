@@ -2,7 +2,7 @@
 
 https://leemendelowitz.github.io/blog/ubuntu-server-virtualbox.html
 
-2. setup mySql
+2. setup MySql
 
 3. setup phpmyadmin
 

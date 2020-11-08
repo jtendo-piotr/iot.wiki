@@ -6,7 +6,7 @@ https://leemendelowitz.github.io/blog/ubuntu-server-virtualbox.html
 
 3. setup phpmyadmin
 
-4. setup python3 (probably done)
+4. setup python3 (probably done during Ubuntu installation)
 
 5. setup flask & Flask RESTfull
 https://www.youtube.com/watch?v=s_ht4AKnWZg

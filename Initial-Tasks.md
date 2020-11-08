@@ -14,3 +14,10 @@ https://www.youtube.com/watch?v=s_ht4AKnWZg
 5a. btw - running Flask on prod:
 https://stackoverflow.com/questions/12269537/is-the-server-bundled-with-flask-safe-to-use-in-production
 
+in addition:
+MySQL easy tutorial:
+https://www.datacamp.com/community/tutorials/mysql-python#ID
+
+ES32 - simple video:
+https://www.youtube.com/watch?v=dblfMlRa6qI
+
